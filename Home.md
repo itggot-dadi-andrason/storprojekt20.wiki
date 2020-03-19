@@ -6,10 +6,10 @@ Welcome to the storprojekt20 wiki!
 6/2 - Idag har jag lagat min validering på uppladdningen av bilder. Jag har lagt till så att om filen är något annat än image-filer kommer den inte kunna laddas upp och så har jag gjort att alla filer är max 2MB stora. Det jag gjorde för att ta reda på det är att jag öppnade min server för alla i klassen och lät de gå in och prova och därmed missbrukade de sidan och på så sätt hittade jag svagheter som jag måste lösa, därav ändringen av valideringen för uppladdning. Nästa gång ska jag fixa så att man inte kan missbruka inloggsystemet så att valideringen ligger mer på server-side och inte client-side som majoriteten av det ligger nu. T.ex kan man nu stänga av required taggen i Html och därmed kan man skapa ett konto utan t.ex mail, lösenord eller namn osv. Det ska jag fixa nästa gång.
 
 10/3 - Jag har inte skrivit här på ett tag av den anledning att jag glömt bort det men en sjukt många saker har hänt sen dess så låt mig ta dig igenom alla ändringar.
-* Lagat serversidad autentisiering för inlogg och registrering
+* Lagat serversidad autentisiering för inlogg och registrering.
 Denna autentisiering blev fixad då man kunde lägga in ingenting in i databasen och att man kunde logga in som "null".
 
-* Gjort om databasstrukturen och lagt till en många till många relation med kategorier och listings
+* Gjort om databasstrukturen och lagt till en många till många relation med kategorier och listings.
 Gjorde om databasstrukturen till den som visas i ER-diagrammet. Jag la till en relationstabell mellan listing och kategorier så att man kan ha koll på vilken listing som har vilken kategori osv. Denna relationstabell skapade en kardinalitet mellan listingsen och kategorierna.
 
 * Skrivit om en hel del kod för att funka med nya databasstrukturen.
