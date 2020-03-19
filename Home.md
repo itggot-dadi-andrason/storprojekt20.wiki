@@ -7,8 +7,11 @@ Welcome to the storprojekt20 wiki!
 
 10/3 - Jag har inte skrivit här på ett tag av den anledning att jag glömt bort det men en sjukt många saker har hänt sen dess så låt mig ta dig igenom alla ändringar.
 * Lagat serversidad autentisiering för inlogg och registrering
+
 * Gjort om databasstrukturen och lagt till en många till många relation med kategorier och listings
 * Skrivit om en hel del kod för att funka med nya databasstrukturen
 * Gjort om app.rb till app.rb och model.rb för att få MVC
-* 
+* Gjort serversidad koll om kategorier vid uppladdning av list
+* Fixat inlägg in i relationstabellen
+* Lagat några buggar såsom att kategorier försvinner vid listing eller t.ex. inlägg in i databasen var fel.
 
