@@ -7,11 +7,21 @@ Welcome to the storprojekt20 wiki!
 
 10/3 - Jag har inte skrivit här på ett tag av den anledning att jag glömt bort det men en sjukt många saker har hänt sen dess så låt mig ta dig igenom alla ändringar.
 * Lagat serversidad autentisiering för inlogg och registrering
+Denna autentisiering blev fixad då man kunde lägga in ingenting in i databasen och att man kunde logga in som "null".
 
 * Gjort om databasstrukturen och lagt till en många till många relation med kategorier och listings
-* Skrivit om en hel del kod för att funka med nya databasstrukturen
-* Gjort om app.rb till app.rb och model.rb för att få MVC
-* Gjort serversidad koll om kategorier vid uppladdning av list
-* Fixat inlägg in i relationstabellen
-* Lagat några buggar såsom att kategorier försvinner vid listing eller t.ex. inlägg in i databasen var fel.
+Gjorde om databasstrukturen till den som visas i ER-diagrammet. Jag la till en relationstabell mellan listing och kategorier så att man kan ha koll på vilken listing som har vilken kategori osv. Denna relationstabell skapade en kardinalitet mellan listingsen och kategorierna.
 
+* Skrivit om en hel del kod för att funka med nya databasstrukturen
+Eftersom jag ändrade databasstrukturen var det flera routes som inte fungerade. Dessa blev lagade genom att jag ändrade model.rb så att alla interaktioner med databasen blev rätt.
+
+* Gjort om app.rb till app.rb och model.rb för att få MVC
+För att få MVC var jag tvungen att lägga till en model.rb som "MODEL" där all databasinteraktion sker. I "CONTROLLER" ligger app.rb där alla routes och sessions ligger.
+* Gjort serversidad koll om kategorier vid uppladdning av list
+Eftersom man kunde lägga in egna kategorier genom att inspektera element på webbsidan så var jag tvungen att lägga in en serversidad koll så att man bara kan välja de kategorier som finns i listan och om man försöker lägga in en egen genom inspektera element blir man redirectad till en sida som säger att man inte får lägga in en egen.
+
+* Fixat inlägg in i relationstabellen
+Jag hade inte riktigt fixat att när man la upp en listing så lades inget in i relationstabellen så att jag var tvungen att lösa det genom att jag tog ut den senaste listingen som lades upp och kategorin som användes.
+
+* Lagat några buggar såsom att kategorier försvinner vid listing eller t.ex. inlägg in i databasen var fel.
+Det var ett problem med att i min "webshop.slim" ville kategorierna inte visas vid listings och jag löste det genom att jag skickade med en lista av alla kategorier i array-form istället för hash-form och tog indexet av den kategorin som fanns i relationstabellen.
