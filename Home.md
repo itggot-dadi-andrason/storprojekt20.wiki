@@ -30,3 +30,4 @@ Det var ett problem med att i min "webshop.slim" ville kategorierna inte visas v
 attgöra:
 fixa mvc lite
 fixa restful routes, (felmeddelanden kan vara en sessions istället för att skapa lättare ting)
+admin stuffs för ta bort användare
