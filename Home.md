@@ -26,8 +26,12 @@ Jag hade inte riktigt fixat att när man la upp en listing så lades inget in i 
 * Lagat några buggar såsom att kategorier försvinner vid listing eller t.ex. inlägg in i databasen var fel.
 Det var ett problem med att i min "webshop.slim" ville kategorierna inte visas vid listings och jag löste det genom att jag skickade med en lista av alla kategorier i array-form istället för hash-form och tog indexet av den kategorin som fanns i relationstabellen.
 
+26/3 - Idag har jag haft feedback samtal med Willbas och har därmed lagat mitt MVC eftersom det fanns lite skräpkod kvar i app.rb som skulle legat i model.rb. Jag har även gjort alla slim error filer till en enda error fil med hjälp av sessions där error-meddelandet och routen skickas med till en slim fil.
+
 
 attgöra:
-fixa mvc lite
-fixa restful routes, (felmeddelanden kan vara en sessions istället för att skapa lättare ting)
-admin stuffs för ta bort användare
+* fixa restful routes, (felmeddelanden kan vara en sessions istället för att skapa lättare ting)
+* admin stuffs för ta bort användare
+* fixa admin delete och användar update på listings
+
+
