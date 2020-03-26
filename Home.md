@@ -25,3 +25,8 @@ Jag hade inte riktigt fixat att när man la upp en listing så lades inget in i 
 
 * Lagat några buggar såsom att kategorier försvinner vid listing eller t.ex. inlägg in i databasen var fel.
 Det var ett problem med att i min "webshop.slim" ville kategorierna inte visas vid listings och jag löste det genom att jag skickade med en lista av alla kategorier i array-form istället för hash-form och tog indexet av den kategorin som fanns i relationstabellen.
+
+
+attgöra:
+fixa mvc lite
+fixa restful routes, (felmeddelanden kan vara en sessions istället för att skapa lättare ting)
