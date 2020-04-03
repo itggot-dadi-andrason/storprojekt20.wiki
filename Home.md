@@ -30,8 +30,9 @@ Det var ett problem med att i min "webshop.slim" ville kategorierna inte visas v
 
 03/4 - Idag har jag spenderat nästan hela lektionen på att fixa lite mer CRUD-funktionalitet på min hemsida. Användare som äger en listing kan nu uppdatera denna om man vill lägga till mer information eller liknande samt ta bort sin egen listing om de vill. Admins kan nu ta bort allas listing ifall den "strider mot reglerna".
 
+04/4 - Idag har jag gjort fixat restful routes i min applikation genom att gruppera de mesta CRUD-funktionalitet till webshoppen i en mapp och användar-funktionalitet såsom login och registrering i en map som "users".
+
 attgöra:
-* fixa restful routes  
 * admin stuffs för ta bort användare
 
 
